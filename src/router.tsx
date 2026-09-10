@@ -11,7 +11,12 @@ import { Analytics } from '@vercel/analytics/react'
 import { Header } from '@/components/layout/header'
 import { Footer } from '@/components/layout/footer'
 import { ThemeProvider } from '@/hooks/use-theme'
-import { activateLocale, getBrowserLocaleParam, getLocale, i18n } from '@/lib/i18n'
+import {
+  activateLocale,
+  getBrowserLocaleParam,
+  getLocale,
+  i18n,
+} from '@/lib/i18n'
 import { LandingPage } from '@/pages/landing'
 import { AboutPage } from '@/pages/about'
 import { ProjectsPage } from '@/pages/projects'
@@ -141,4 +146,3 @@ declare module '@tanstack/react-router' {
     router: typeof router
   }
 }
-

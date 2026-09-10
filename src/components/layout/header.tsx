@@ -16,7 +16,11 @@ export function Header() {
   const currentLocaleParam = locale === 'en' ? 'en' : 'pt-br'
 
   // Slug currently in the URL (e.g. 'sobre', 'about', 'projetos', 'projects', or '' for home)
-  const currentSlug = location.pathname.split('/').filter(Boolean).slice(1).join('/')
+  const currentSlug = location.pathname
+    .split('/')
+    .filter(Boolean)
+    .slice(1)
+    .join('/')
 
   // Canonical page key for active state and locale switcher
   const pageKey = getPageKey(currentSlug)
@@ -77,20 +81,54 @@ export function Header() {
           {/* Locale switcher — typed Links per possible combination */}
           {locale === 'en' ? (
             pageKey === 'about' ? (
-              <Link to="/$locale/sobre" params={{ locale: 'pt-br' }} className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum">PT</Link>
+              <Link
+                to="/$locale/sobre"
+                params={{ locale: 'pt-br' }}
+                className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum"
+              >
+                PT
+              </Link>
             ) : pageKey === 'projects' ? (
-              <Link to="/$locale/projetos" params={{ locale: 'pt-br' }} className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum">PT</Link>
+              <Link
+                to="/$locale/projetos"
+                params={{ locale: 'pt-br' }}
+                className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum"
+              >
+                PT
+              </Link>
             ) : (
-              <Link to="/$locale" params={{ locale: 'pt-br' }} className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum">PT</Link>
+              <Link
+                to="/$locale"
+                params={{ locale: 'pt-br' }}
+                className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum"
+              >
+                PT
+              </Link>
             )
+          ) : pageKey === 'about' ? (
+            <Link
+              to="/$locale/about"
+              params={{ locale: 'en' }}
+              className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum"
+            >
+              EN
+            </Link>
+          ) : pageKey === 'projects' ? (
+            <Link
+              to="/$locale/projects"
+              params={{ locale: 'en' }}
+              className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum"
+            >
+              EN
+            </Link>
           ) : (
-            pageKey === 'about' ? (
-              <Link to="/$locale/about" params={{ locale: 'en' }} className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum">EN</Link>
-            ) : pageKey === 'projects' ? (
-              <Link to="/$locale/projects" params={{ locale: 'en' }} className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum">EN</Link>
-            ) : (
-              <Link to="/$locale" params={{ locale: 'en' }} className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum">EN</Link>
-            )
+            <Link
+              to="/$locale"
+              params={{ locale: 'en' }}
+              className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-biolum"
+            >
+              EN
+            </Link>
           )}
           <AnimatedThemeToggler
             theme={theme}
@@ -103,5 +141,3 @@ export function Header() {
     </header>
   )
 }
-
-

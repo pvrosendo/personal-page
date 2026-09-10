@@ -5,8 +5,8 @@
 ## Portfolio
 
 - [Portfolio](https://pvrosendo.is-a.dev/): Personal portfolio and selected projects.
-- [About](https://pvrosendo.is-a.dev/en/sobre): Experience, education, and technical background.
-- [Projects](https://pvrosendo.is-a.dev/en/projetos): Selected software, web, and embedded projects.
+- [About](https://pvrosendo.is-a.dev/en/about): Experience, education, and technical background.
+- [Projects](https://pvrosendo.is-a.dev/en/projects): Selected software, web, and embedded projects.
 
 ## Profiles
 

@@ -11,9 +11,9 @@ export const copy = {
     slugProjects: 'projetos',
     navAbout: 'Sobre',
     navProjects: 'Projetos',
-    engineer: 'Software Engineer',
+    engineer: 'Engenheiro de Software',
     tagline:
-      'Desenvolvedor de software movido pela curiosidade em entender como as coisas funcionam.',
+      'Engenheiro de software movido pela curiosidade em entender como as coisas funcionam.',
     viewProjects: 'Projetos',
     readAbout: 'Sobre',
     aboutEyebrow: '// SOBRE',
@@ -38,7 +38,8 @@ export const copy = {
     navAbout: 'About',
     navProjects: 'Projects',
     engineer: 'Software Engineer',
-    tagline: 'Software engineer driven by curiosity on understanding how things work.',
+    tagline:
+      'Software engineer driven by curiosity on understanding how things work.',
     viewProjects: 'Projects',
     readAbout: 'About',
     aboutEyebrow: '// ABOUT',
@@ -79,7 +80,7 @@ export function getPageKey(slug: string): PageKey | null {
 export function getBrowserLocaleParam(): 'en' | 'pt-br' {
   const lang =
     typeof navigator !== 'undefined'
-      ? (navigator.language || navigator.languages?.[0] || '')
+      ? navigator.language || navigator.languages?.[0] || ''
       : ''
   return lang.toLowerCase().startsWith('en') ? 'en' : 'pt-br'
 }
@@ -95,4 +96,3 @@ export function getLocale(value: string): Locale {
 }
 
 activateLocale('pt-BR')
-

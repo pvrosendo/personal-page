@@ -16,7 +16,10 @@ export const experiences: Array<{
 }> = [
   {
     company: 'Globo',
-    period: { 'pt-BR': 'ago de 2025 — o momento', en: 'Aug 2025 — present' },
+    period: {
+      'pt-BR': 'ago de 2025 — até o momento',
+      en: 'Aug 2025 — present',
+    },
     description: {
       'pt-BR':
         'Atuação no ecossistema de autenticação e identidade da Globo, contribuindo para sistemas críticos e de alto volume com desenvolvimento de APIs e plataformas internas em Go e React, integração com OAuth2/OIDC, Pub/Sub e serviços de nuvem, além de soluções com MongoDB, Redis e Grafana.',
@@ -47,7 +50,7 @@ export const experiences: Array<{
   },
   {
     role: {
-      'pt-BR': 'Coordenador de programação',
+      'pt-BR': 'Coordenador de Programação',
       en: 'Software Project Coordinator',
     },
     company: 'MinervaBots - UFRJ',
@@ -61,7 +64,7 @@ export const experiences: Array<{
   {
     role: {
       'pt-BR': 'Eletrônico e Programador',
-      en: 'Electronics and Programmer',
+      en: 'Electronics and Software Developer',
     },
     company: 'MinervaBots - UFRJ',
     period: { 'pt-BR': 'nov de 2022 — mai de 2023', en: 'Nov 2022 — May 2023' },
@@ -74,7 +77,7 @@ export const experiences: Array<{
   {
     role: {
       'pt-BR': 'Trainee Eletrônico e Programador',
-      en: 'Electronics and Programmer Trainee',
+      en: 'Electronics and Software Trainee',
     },
     company: 'MinervaBots - UFRJ',
     period: { 'pt-BR': 'set de 2022 — nov de 2022', en: 'Sep 2022 — Nov 2022' },
@@ -103,7 +106,7 @@ export const education = [
     company: 'UFRJ - Universidade Federal do Rio de Janeiro',
     period: { 'pt-BR': 'mar de 2020 — dez de 2024', en: 'Mar 2020 — Dec 2024' },
     status: {
-      'pt-BR': 'Nível de formação: Pausado',
+      'pt-BR': 'Status da formação: Pausado',
       en: 'Education status: Paused',
     },
   },
@@ -116,7 +119,7 @@ export const skills: Array<{ category: Localized; values: string }> = [
   },
   {
     category: { 'pt-BR': 'Front-end', en: 'Front-end' },
-    values: 'React · Next.js · Tanstack · Tailwind',
+    values: 'React · Next.js · TanStack · Tailwind',
   },
   {
     category: { 'pt-BR': 'Back-end', en: 'Back-end' },
@@ -141,7 +144,7 @@ export const projects = [
         'Blog pessoal feito com temática única juntando Tubarões, The Witcher e Computação.',
       en: 'Personal blog made with a unique theme combining Sharks, The Witcher and Computing.',
     },
-    stack: ['React',  'TypeScript', 'TanStack', 'Tailwind', 'i18next'],
+    stack: ['React', 'TypeScript', 'TanStack', 'Tailwind', 'i18next'],
     links: [
       {
         label: 'GitHub',
@@ -154,7 +157,8 @@ export const projects = [
     id: '2',
     title: 'Portfolio',
     description: {
-      'pt-BR': 'Este proprio site. Feito visando minimalismo, performance e profissionalismo.',
+      'pt-BR':
+        'Este próprio site. Feito visando minimalismo, performance e profissionalismo.',
       en: 'This very site. Built with a focus on minimalism, performance, and professionalism.',
     },
     stack: ['React', 'TypeScript', 'Vite SPA', 'Tailwind', 'LinguiJS'],
@@ -195,14 +199,7 @@ export const projects = [
       'pt-BR': 'Site interativo para descobrir mais sobre os tubarões.',
       en: 'Interactive website to discover more about sharks.',
     },
-    stack: [
-      'React',
-      'Next.js',
-      'Tailwind',
-      'TypeScript',
-      'GSAP',
-      'Canvas 2D',
-    ],
+    stack: ['React', 'Next.js', 'Tailwind', 'TypeScript', 'GSAP', 'Canvas 2D'],
     links: [{ label: 'site', href: 'https://learn-sharks.vercel.app/' }],
   },
   {
