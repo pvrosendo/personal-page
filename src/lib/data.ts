@@ -144,7 +144,7 @@ export const projects = [
         'Blog pessoal feito com temática única juntando Tubarões, The Witcher e Computação.',
       en: 'Personal blog made with a unique theme combining Sharks, The Witcher and Computing.',
     },
-    stack: ['React', 'TypeScript', 'TanStack', 'Tailwind', 'i18next'],
+    stack: ['React', 'TanStack', 'Tailwind', 'i18next'],
     links: [
       {
         label: 'GitHub',
@@ -161,7 +161,7 @@ export const projects = [
         'Este próprio site. Feito visando minimalismo, performance e profissionalismo.',
       en: 'This very site. Built with a focus on minimalism, performance, and professionalism.',
     },
-    stack: ['React', 'TypeScript', 'Vite SPA', 'Tailwind', 'LinguiJS'],
+    stack: ['React', 'TypeScript', 'Vite SPA', 'LinguiJS'],
     links: [
       { label: 'GitHub', href: 'https://github.com/pvrosendo/personal-page' },
       { label: 'site', href: 'https://pvrosendo.is-a.dev/' },
@@ -199,7 +199,7 @@ export const projects = [
       'pt-BR': 'Site interativo para descobrir mais sobre os tubarões.',
       en: 'Interactive website to discover more about sharks.',
     },
-    stack: ['React', 'Next.js', 'Tailwind', 'TypeScript', 'GSAP', 'Canvas 2D'],
+    stack: ['React', 'Next.js', 'GSAP', 'Canvas 2D'],
     links: [{ label: 'site', href: 'https://learn-sharks.vercel.app/' }],
   },
   {

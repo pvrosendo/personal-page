@@ -66,14 +66,20 @@ export function AboutPage() {
         <h2 className="mb-6 font-display text-2xl font-semibold tracking-tight">
           {text.languages}
         </h2>
-        <p className="text-base text-muted-foreground">
-          {text.portuguese} —{' '}
-          <strong className="font-medium text-foreground">{text.native}</strong>{' '}
-          <span className="mx-2 text-border">·</span> {text.english} —{' '}
-          <strong className="font-medium text-foreground">
-            {text.advanced}
-          </strong>
-        </p>
+        <ul className="flex flex-col gap-2 text-base text-muted-foreground sm:flex-row sm:gap-0 sm:divide-x sm:divide-border">
+          <li className="sm:pr-5">
+            {text.portuguese} —{' '}
+            <strong className="font-medium text-foreground">
+              {text.native}
+            </strong>
+          </li>
+          <li className="sm:pl-5">
+            {text.english} —{' '}
+            <strong className="font-medium text-foreground">
+              {text.advanced}
+            </strong>
+          </li>
+        </ul>
       </section>
     </article>
   )
