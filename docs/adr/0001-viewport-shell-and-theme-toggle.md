@@ -11,7 +11,7 @@ The first visual pass allowed the landing route to overflow vertically because i
 
 - The application shell spans the viewport width; max-width containers are reserved for editorial content alignment.
 - The landing route uses the available space between header and footer and does not intentionally scroll. About and Projects remain normal scrollable pages.
-- The portrait placeholder is hidden below the `md` breakpoint. Mobile landing content is centered while the header and footer remain visible.
+- The landing route uses a centered, typography-only hero across all viewports while the header and footer remain visible; the portrait photo is reserved for the About page.
 - Supporting text uses a minimum readable scale of `12px`; meaningful descriptions use at least the body text scale.
 - The primary CTA keeps the Witcher accent with an explicit dark `cta-foreground` token instead of white text.
 - `startViewTransition` is invoked as a method of `document`; the new root snapshot is animated with a `diamond` clip-path after `transition.ready`, with an immediate fallback for unsupported browsers and reduced-motion users.
